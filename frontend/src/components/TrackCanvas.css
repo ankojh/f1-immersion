@@ -1,0 +1,66 @@
+.track-views {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.track-canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.track-canvas-grid-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.track-canvas-panel {
+  min-width: 0;
+}
+
+.track-canvas-label {
+  margin-bottom: 0.5rem;
+  color: #9ca3af;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.track-canvas-wrap {
+  flex: 0 0 auto;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0b0f14;
+}
+
+.track-canvas-wrap-main {
+  height: 560px;
+}
+
+.track-canvas-wrap-small {
+  height: 560px;
+}
+
+.track-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.track-canvas:active {
+  cursor: grabbing;
+}
+
+.track-canvas-wrap-main canvas {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .track-canvas-grid {
+    grid-template-columns: 1fr;
+  }
+}

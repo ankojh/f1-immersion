@@ -1,0 +1,150 @@
+.session-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  min-height: calc(100vh - 57px);
+}
+
+.session-detail-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.back-link {
+  color: #9ca3af;
+  text-decoration: none;
+  font-size: 0.875rem;
+  width: fit-content;
+}
+
+.back-link:hover {
+  color: #f3f4f6;
+}
+
+.session-detail .eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e10600;
+}
+
+.session-detail h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: #f3f4f6;
+}
+
+.session-detail .subtitle {
+  margin: 0.25rem 0 0;
+  color: #9ca3af;
+}
+
+.time-controls {
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+.time-controls-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.time-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+}
+
+.time-readout {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #f3f4f6;
+  font-variant-numeric: tabular-nums;
+}
+
+.car-count {
+  margin-left: auto;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.playback-controls {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+
+.playback-button {
+  min-width: 6rem;
+  height: 2.5rem;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background: #e10600;
+  color: #f3f4f6;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.playback-button:hover {
+  background: #b80500;
+}
+
+.time-slider {
+  width: 100%;
+  accent-color: #e10600;
+}
+
+.time-range-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.35rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.chunk-status {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.chunk-status-error {
+  color: #fca5a5;
+}
+
+.panel-loading,
+.panel-error {
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.panel-loading {
+  border: 1px solid #374151;
+  background: #111827;
+  color: #d1d5db;
+}
+
+.panel-loading .hint {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.panel-error {
+  border: 1px solid #991b1b;
+  color: #fca5a5;
+}
